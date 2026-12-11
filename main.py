@@ -44,7 +44,7 @@ def question_form(question):
         question[4],
         question[5]
     ]
-    shuffle(answer_list)
+    shuffle(answers_list)
     return render_template(
         'test.html',
         question=question[1],
